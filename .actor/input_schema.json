@@ -1,0 +1,15 @@
+{
+    "title": "Email Verifier & Validator input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "emails": {
+            "title": "Email addresses",
+            "type": "array",
+            "description": "The email addresses to verify, one per line. Duplicates are removed and you are charged once per unique email.",
+            "editor": "stringList",
+            "prefill": ["support@apify.com", "hello@mailthentic.com"]
+        }
+    },
+    "required": ["emails"]
+}

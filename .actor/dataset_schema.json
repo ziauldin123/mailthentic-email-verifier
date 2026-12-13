@@ -1,0 +1,36 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Verification results",
+            "transformation": {
+                "fields": [
+                    "email",
+                    "result",
+                    "status",
+                    "safe_to_send",
+                    "confidence_score",
+                    "is_catch_all",
+                    "mailbox_confirmed",
+                    "mx_provider",
+                    "reason"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "email": {"label": "Email", "format": "text"},
+                    "result": {"label": "Result", "format": "text"},
+                    "status": {"label": "Status code", "format": "text"},
+                    "safe_to_send": {"label": "Safe to send", "format": "text"},
+                    "confidence_score": {"label": "Confidence", "format": "number"},
+                    "is_catch_all": {"label": "Catch-all", "format": "boolean"},
+                    "mailbox_confirmed": {"label": "Mailbox confirmed", "format": "boolean"},
+                    "mx_provider": {"label": "Email provider", "format": "text"},
+                    "reason": {"label": "Reason", "format": "text"}
+                }
+            }
+        }
+    }
+}
