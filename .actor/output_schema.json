@@ -1,0 +1,13 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Email verification results",
+    "description": "One row per input email with its verification result, safe-to-send verdict and mailbox details.",
+    "properties": {
+        "results": {
+            "type": "string",
+            "title": "Verification results",
+            "description": "Dataset items in the overview view: email, result, status, safe_to_send, confidence_score, is_catch_all, mailbox_confirmed, mx_provider and reason.",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        }
+    }
+}
